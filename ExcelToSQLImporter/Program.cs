@@ -8,7 +8,7 @@ using System.Configuration;
 namespace ExcelToSqlImporter
 {
     /// <summary>
-    ///  This program imports an excel spreadsheet into SQL Server.
+    ///   
     /// </summary>
     class Program
     {
