@@ -18,8 +18,7 @@ namespace ExcelToSqlImporter
             string connectionString = ConfigurationManager.ConnectionStrings["TvcOperationsDB"].ConnectionString;
             string tableName = ConfigurationManager.AppSettings["TableName"];
             string sheetName = ConfigurationManager.AppSettings["SheetName"];
-
-
+             
             try
             {
                 ImportExcelToSql(excelFilePath, connectionString, tableName, sheetName);
